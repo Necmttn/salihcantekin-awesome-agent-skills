@@ -1,0 +1,9 @@
+{
+    "chat.tools.terminal.autoApprove": {
+        "mkdir": true,
+        "/^python3 -c '\nimport os\ndomains = \\{\n    \"software-development\": \\[\"code-review\", \"test-generation\", \"refactoring\", \"debugging\", \"code-documentation\", \"git-commit-messages\", \"api-development\"\\],\n    \"devops\": \\[\"docker\", \"ci-cd-pipelines\", \"kubernetes\", \"terraform-iac\", \"monitoring-logging\"\\],\n    \"data-and-ai\": \\[\"data-analysis\", \"sql-optimization\", \"prompt-engineering\", \"ml-pipeline\"\\],\n    \"security\": \\[\"code-security-audit\", \"dependency-scanning\", \"authentication-patterns\"\\],\n    \"architecture\": \\[\"system-design\", \"api-design\", \"database-schema-design\"\\],\n    \"content\": \\[\"technical-writing\", \"readme-generator\", \"changelog-generator\"\\],\n    \"productivity\": \\[\"code-translation\", \"regex-builder\", \"performance-optimization\"\\]\n\\}\nexpected_files = \\[\"README\\.md\", \"skill\\.md\", \"claude\\.md\", \"cline\\.md\", \"copilot-instructions\\.md\", \"cursor\\.md\", \"universal\\.md\", \"windsurf\\.md\"\\]\nmissing = \\[\\]\nfor d, skills in domains\\.items\\(\\):\n    for hasattr in skills:\n        for f in expected_files:\n            p = f\"skills/\\{d\\}/\\{hasattr\\}/\\{f\\}\"\n            if not os\\.path\\.exists\\(p\\):\n                missing\\.append\\(p\\)\nif missing:\n    print\\(f\"Eksik dosya sayısı: \\{len\\(missing\\)\\}\"\\)\n    for m in missing:\n        print\\(m\\)\nelse:\n    print\\(\"Tüm dosyalar tam!\"\\)\n'$/": {
+            "approve": true,
+            "matchCommandLine": true
+        }
+    }
+}
