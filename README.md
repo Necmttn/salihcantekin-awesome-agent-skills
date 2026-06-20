@@ -182,6 +182,7 @@ Quick links using `software-development/code-review` as example:
 |-------|-------------|-----------|
 | [Prompt Optimizer](skills/meta-agent/claude/prompt-optimizer/) | Improve instruction quality through evaluation loops, scoring, and regression checks | All |
 | [Agent Workflow Designer](skills/meta-agent/claude/agent-workflow-designer/) | Design reliable multi-step agent workflows with tool orchestration and fallback logic | All |
+| [ax Workflow Reconstructor](skills/meta-agent/claude/ax-workflow-reconstructor/) | Reconstruct how shipped changes happened using local ax session, recall, and commit-adjacent graph queries | All |
 
 ---
 
